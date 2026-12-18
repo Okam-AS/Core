@@ -73,7 +73,7 @@ export default {
   checkoutPage_newCard: "Neue Karte",
   checkoutPage_rememberCard: "Karte merken",
   checkoutPage_paymentFailedCheckCardDetails: "Zahlung fehlgeschlagen. Überprüfe die Kartendaten und versuche es erneut.",
-  checkoutPage_isClosedForNow: "ist zum gewählten Zeitpunkt geschlossen",
+  checkoutPage_isClosedForNow: "ist gerade geschlossen",
   checkoutPage_canTakeLonger: "Wir melden uns, sobald wir öffnen.",
   checkoutPage_loginDescription: "Du musst deine Telefonnummer bestätigen, um die Bestellung abzuschließen",
   checkoutPage_login: "Telefonnummer bestätigen",
